@@ -1,13 +1,3 @@
-# Simple-Temperature-and-Humidity-monitoring-with-MQTT
-
-<p align="center">
-  <img width="363" height="352" alt="image" src="https://github.com/user-attachments/assets/abc67185-7dda-4bbc-b0aa-b69083cc1871" />
-</p>
-
-To get this ready for your GitHub repository, here is the full content formatted specifically for a README.md file. You can copy the entire block below and paste it into your editor.
-
-Markdown
-
 # Simple Temperature and Humidity Monitoring with MQTT
 
 <p align="center">
